@@ -55,7 +55,7 @@ Três caminhos, do mais simples ao mais avançado:
 Com a skill instalada, basta pedir em linguagem natural:
 
 ```
-direção dinâmica sobre IA no carckhe
+direção dinâmica sobre IA no cinema
 ```
 ```
 monta um pacote de vídeo dinâmico pra esse produto, versão 9:16, 15s
@@ -75,7 +75,7 @@ skill/
     ├── biblioteca-tomadas.md   # tomadas de câmera (push-in, crash zoom, orbit…) + sequências por assunto
     └── presets.md              # 6 presets de estilo + guia de conflito visual por domínio
 exemplos/                       # pacotes gerados (treinamento por exemplos)
-├── ia-no-carckhe.md
+├── ia-no-cinema.md
 └── hormozi-12-dicas.md
 ```
 
@@ -91,7 +91,7 @@ Copie a pasta `skill/` para o diretório de skills do Claude Code, com o nome da
 cp -r skill ~/.claude/skills/mestre-direcao-dinamica
 ```
 
-A skill passa a ser acionada automaticamente quando você pedir "direção dinâmica", "vídeo dinâmico sobre X", "storyboard + prompt de vídeo", "pacote de vídeo" ou der um assunto pra virar vídeo carckhetográfico.
+A skill passa a ser acionada automaticamente quando você pedir "direção dinâmica", "vídeo dinâmico sobre X", "storyboard + prompt de vídeo", "pacote de vídeo" ou der um assunto pra virar vídeo cinematográfico.
 
 ## Licença
 
